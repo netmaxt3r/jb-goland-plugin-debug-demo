@@ -1,0 +1,12 @@
+go 1.25.5
+
+use (
+	./app
+	./plugin
+	./plugin-api
+)
+
+replace (
+	github.com/netmaxt3r/gplugin/api v0.0.0 => ./plugin-api
+	github.com/netmaxt3r/gplugin/sample-plugin v0.0.0 => ./plugin
+)
